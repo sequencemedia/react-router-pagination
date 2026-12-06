@@ -3,7 +3,7 @@
 if (process.env.CI === 'true') process.exit(0)
 
 // @ts-ignore
-Promise.resolve(import('husky'))
+import('husky')
   .then(({ default: husky }) => { husky() })
   .catch((e) => {
     if (e instanceof Error) {
