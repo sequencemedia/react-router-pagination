@@ -2,7 +2,6 @@
 
 if (process.env.CI === 'true') process.exit(0)
 
-// @ts-ignore
 import('husky')
   .then(({ default: husky }) => { husky() })
   .catch((e) => {
